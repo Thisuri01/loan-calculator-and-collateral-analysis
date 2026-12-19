@@ -13,6 +13,7 @@ st.set_page_config(
 )
 
 
+
 # ==========================================================
 # 2. CUSTOM CSS – IMPROVED TEXT CLARITY AND CONTRAST
 # ==========================================================
@@ -34,7 +35,7 @@ st.markdown("""
 
     /* HEADINGS */
     h1, h2, h3, h4, h5, h6 {
-        color: #a9afb8 !important;
+        color: #12345b !important;
         font-weight: 700 !important;
     }
 
@@ -200,7 +201,7 @@ st.markdown("""
     /* FOOTER */
     .footer {
         text-align: center;
-        color: #a9afb8 !important;
+        color: #526174 !important;
         font-size: 13px;
         padding-top: 25px;
     }
