@@ -75,6 +75,7 @@ LTV = \frac{\text{Loan Amount}}{\text{Market Value}} \times 100
 \text{FSV Exposure} = \frac{\text{Loan Amount}}{\text{Forced Sale Value}} \times 100
 \]
 
+
 ## Technologies Used
 
 - Python
