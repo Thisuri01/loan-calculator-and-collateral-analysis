@@ -12,18 +12,203 @@ st.set_page_config(
     initial_sidebar_state="expanded"
 )
 
-# ==========================================================
-# ==========================================================
 
+# ==========================================================
 # 2. CUSTOM CSS – IMPROVED TEXT CLARITY AND CONTRAST
-
 # ==========================================================
 
 st.markdown("""
+<style>
 
-\<style>      /\* =========================================        MAIN APPLICATION     ========================================= \*/      .stApp {         background-color: #f3f7fc;         color: #1f2937;     }      .block-container {         padding-top: 1.8rem;         padding-bottom: 3rem;         max-width: 1450px;     }      /\* =========================================        HEADINGS     ========================================= \*/      h1, h2, h3, h4, h5, h6 {         color: #12345b !important;         font-weight: 700 !important;     }      /\* Main body text \*/     p, li, span {         color: #26364a;     }      /\* Captions and descriptions \*/     .stCaption,     [data-testid="stCaptionContainer"] p {         color: #526174 !important;         font-size: 14px !important;     }      /\* =========================================        METRIC CARDS     ========================================= \*/      div[data-testid="stMetric"] {         background: linear-gradient(135deg, #ffffff, #f8fbff);         border: 1px solid #dce7f5;         border-radius: 15px;         padding: 20px 22px;         box-shadow: 0 3px 10px rgba(24, 59, 100, 0.05);     }      div[data-testid="stMetricLabel"] {         color: #344b65 !important;         font-weight: 650 !important;     }      div[data-testid="stMetricValue"] {         color: #1456a0 !important;         font-weight: 750 !important;     }      div[data-testid="stMetricDelta"] {         color: #344b65 !important;     }      /\* =========================================        DASHBOARD HEADER     ========================================= \*/      .hero {         background: linear-gradient(120deg, #12345b, #1768ac);         padding: 30px;         border-radius: 18px;         color: #ffffff !important;         margin-bottom: 25px;     }      .hero h1 {         color: #ffffff !important;         margin-bottom: 8px;     }      .hero p {         color: #ffffff !important;         font-size: 16px;         margin-bottom: 0;     }      /\* =========================================        SIDEBAR     ========================================= \*/      section[data-testid="stSidebar"] {         background-color: #eaf1fa;     }      section[data-testid="stSidebar"] h1,     section[data-testid="stSidebar"] h2,     section[data-testid="stSidebar"] h3 {         color: #12345b !important;     }      section[data-testid="stSidebar"] p,     section[data-testid="stSidebar"] span,     section[data-testid="stSidebar"] label {         color: #263b55 !important;     }      /\* Sidebar radio buttons \*/     section[data-testid="stSidebar"] div[role="radiogroup"] label {         color: #1f3652 !important;         font-weight: 600 !important;     }      /\* =========================================        INPUT FIELDS     ========================================= \*/      label,     [data-testid="stWidgetLabel"] p {         color: #263b55 !important;         font-weight: 650 !important;     }      input,     textarea {         color: #172b4d !important;         background-color: #ffffff !important;     }      input::placeholder,     textarea::placeholder {         color: #718096 !important;         opacity: 1;     }      /\* Select boxes \*/     div[data-baseweb="select"] \* {         color: #263b55 !important;     }      /\* Number input buttons \*/     div[data-testid="stNumberInput"] button {         color: #1456a0 !important;     }      /\* =========================================        DATAFRAMES / TABLES     ========================================= \*/      [data-testid="stDataFrame"] {         border: 1px solid #dce7f5;         border-radius: 10px;     }      /\* =========================================        STATUS MESSAGES     ========================================= \*/      .status {         padding: 12px 16px;         border-radius: 10px;         margin: 8px 0;         font-weight: 600;     }      .status-good {         background-color: #e5f6ed;         color: #145c3a !important;         border-left: 5px solid #239b62;     }      .status-warning {         background-color: #fff4d6;         color: #704900 !important;         border-left: 5px solid #e5a000;     }      .status-danger {         background-color: #fde8e7;         color: #922323 !important;         border-left: 5px solid #d64545;     }      .status-info {         background-color: #e8f2ff;         color: #174579 !important;         border-left: 5px solid #2878c8;     }      /\* =========================================        ALERTS AND INFORMATION BOXES     ========================================= \*/      [data-testid="stAlert"] p {         color: #263b55 !important;     }      /\* =========================================        DIVIDERS     ========================================= \*/      hr {         border-color: #cbd8e8 !important;     }      /\* =========================================        BUTTONS     ========================================= \*/      .stButton button {         font-weight: 650 !important;     }      /\* =========================================        FOOTER     ========================================= \*/      .footer {         text-align: center;         color: #526174 !important;         font-size: 13px;         padding-top: 25px;     }  \</style>
+    /* MAIN APPLICATION */
+    .stApp {
+        background-color: #f3f7fc;
+        color: #1f2937;
+    }
 
+    .block-container {
+        padding-top: 1.8rem;
+        padding-bottom: 3rem;
+        max-width: 1450px;
+    }
+
+    /* HEADINGS */
+    h1, h2, h3, h4, h5, h6 {
+        color: #12345b !important;
+        font-weight: 700 !important;
+    }
+
+    /* GENERAL TEXT */
+    p, li, span {
+        color: #26364a;
+    }
+
+    /* CAPTIONS */
+    .stCaption,
+    [data-testid="stCaptionContainer"] p {
+        color: #526174 !important;
+        font-size: 14px !important;
+    }
+
+    /* METRIC CARDS */
+    div[data-testid="stMetric"] {
+        background: linear-gradient(135deg, #ffffff, #f8fbff);
+        border: 1px solid #dce7f5;
+        border-radius: 15px;
+        padding: 20px 22px;
+        box-shadow: 0 3px 10px rgba(24, 59, 100, 0.05);
+    }
+
+    div[data-testid="stMetricLabel"] {
+        color: #344b65 !important;
+        font-weight: 650 !important;
+    }
+
+    div[data-testid="stMetricValue"] {
+        color: #1456a0 !important;
+        font-weight: 750 !important;
+    }
+
+    div[data-testid="stMetricDelta"] {
+        color: #344b65 !important;
+    }
+
+    /* DASHBOARD HEADER */
+    .hero {
+        background: linear-gradient(120deg, #12345b, #1768ac);
+        padding: 30px;
+        border-radius: 18px;
+        color: #ffffff !important;
+        margin-bottom: 25px;
+    }
+
+    .hero h1 {
+        color: #ffffff !important;
+        margin-bottom: 8px;
+    }
+
+    .hero p {
+        color: #ffffff !important;
+        font-size: 16px;
+        margin-bottom: 0;
+    }
+
+    /* SIDEBAR */
+    section[data-testid="stSidebar"] {
+        background-color: #eaf1fa;
+    }
+
+    section[data-testid="stSidebar"] h1,
+    section[data-testid="stSidebar"] h2,
+    section[data-testid="stSidebar"] h3 {
+        color: #12345b !important;
+    }
+
+    section[data-testid="stSidebar"] p,
+    section[data-testid="stSidebar"] span,
+    section[data-testid="stSidebar"] label {
+        color: #263b55 !important;
+    }
+
+    section[data-testid="stSidebar"] div[role="radiogroup"] label {
+        color: #1f3652 !important;
+        font-weight: 600 !important;
+    }
+
+    /* INPUT FIELDS */
+    label,
+    [data-testid="stWidgetLabel"] p {
+        color: #263b55 !important;
+        font-weight: 650 !important;
+    }
+
+    input,
+    textarea {
+        color: #172b4d !important;
+        background-color: #ffffff !important;
+    }
+
+    input::placeholder,
+    textarea::placeholder {
+        color: #718096 !important;
+        opacity: 1;
+    }
+
+    /* SELECT BOXES */
+    div[data-baseweb="select"] * {
+        color: #263b55 !important;
+    }
+
+    /* NUMBER INPUT BUTTONS */
+    div[data-testid="stNumberInput"] button {
+        color: #1456a0 !important;
+    }
+
+    /* DATAFRAMES AND TABLES */
+    [data-testid="stDataFrame"] {
+        border: 1px solid #dce7f5;
+        border-radius: 10px;
+    }
+
+    /* STATUS MESSAGES */
+    .status {
+        padding: 12px 16px;
+        border-radius: 10px;
+        margin: 8px 0;
+        font-weight: 600;
+    }
+
+    .status-good {
+        background-color: #e5f6ed;
+        color: #145c3a !important;
+        border-left: 5px solid #239b62;
+    }
+
+    .status-warning {
+        background-color: #fff4d6;
+        color: #704900 !important;
+        border-left: 5px solid #e5a000;
+    }
+
+    .status-danger {
+        background-color: #fde8e7;
+        color: #922323 !important;
+        border-left: 5px solid #d64545;
+    }
+
+    .status-info {
+        background-color: #e8f2ff;
+        color: #174579 !important;
+        border-left: 5px solid #2878c8;
+    }
+
+    /* ALERTS AND INFORMATION BOXES */
+    [data-testid="stAlert"] p {
+        color: #263b55 !important;
+    }
+
+    /* DIVIDERS */
+    hr {
+        border-color: #cbd8e8 !important;
+    }
+
+    /* BUTTONS */
+    .stButton button {
+        font-weight: 650 !important;
+    }
+
+    /* FOOTER */
+    .footer {
+        text-align: center;
+        color: #526174 !important;
+        font-size: 13px;
+        padding-top: 25px;
+    }
+
+</style>
 """, unsafe_allow_html=True)
+
+
 
 
 
