@@ -34,7 +34,7 @@ st.markdown("""
 
     /* HEADINGS */
     h1, h2, h3, h4, h5, h6 {
-        color: #12345b !important;
+        color: #a9afb8 !important;
         font-weight: 700 !important;
     }
 
@@ -200,7 +200,7 @@ st.markdown("""
     /* FOOTER */
     .footer {
         text-align: center;
-        color: #526174 !important;
+        color: #a9afb8 !important;
         font-size: 13px;
         padding-top: 25px;
     }
