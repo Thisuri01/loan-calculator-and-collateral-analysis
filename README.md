@@ -34,46 +34,47 @@ It provides an interactive interface with real-time calculations and visual indi
 
 The application uses the following formulas:
 
-**Monthly Interest Rate**
+### 1. Monthly Interest Rate
 
-\[
+$$
 r = \frac{\text{Annual Interest Rate}}{12 \times 100}
-\]
+$$
 
-**Monthly Instalment (EMI)**
+### 2. Monthly Instalment (EMI)
 
-\[
+$$
 EMI = \frac{P \times r}{1-(1+r)^{-n}}
-\]
+$$
 
 Where:
-- \(P\) = Loan amount
-- \(r\) = Monthly interest rate
-- \(n\) = Loan term in months
 
-**Total Repayment**
+- $P$ = Loan amount
+- $r$ = Monthly interest rate
+- $n$ = Loan term in months
 
-\[
+### 3. Total Repayment
+
+$$
 \text{Total Repayment} = EMI \times n
-\]
+$$
 
-**Total Interest Payable**
+### 4. Total Interest Payable
 
-\[
+$$
 \text{Total Interest} = \text{Total Repayment} - P
-\]
+$$
 
-**Loan-to-Value (LTV) Ratio**
+### 5. Loan-to-Value (LTV) Ratio
 
-\[
+$$
 LTV = \frac{\text{Loan Amount}}{\text{Market Value}} \times 100
-\]
+$$
 
-**Exposure Against Forced Sale Value**
+### 6. Exposure Against Forced Sale Value
 
-\[
+$$
 \text{FSV Exposure} = \frac{\text{Loan Amount}}{\text{Forced Sale Value}} \times 100
-\]
+$$
 
 
 ## Technologies Used
